@@ -1,0 +1,28 @@
+--bg-primary: #F8F4EE;
+--bg-secondary: #E7D8C8;
+--accent: #B08A62;
+--text-dark: #231A15;
+--text-soft: #6E5C4E;
+--line: rgba(35,26,21,0.12);
+
+font-family: 'Cormorant Garamond', serif;
+font-weight: 400;
+letter-spacing: 2px;
+
+font-family: 'Inter', sans-serif;
+font-weight: 300;
+line-height: 1.8;
+
+Combo tôi chốt cho bạn
+
+Font:
+
+Cormorant Garamond
+Inter
+
+Màu:
+
+#F8F4EE
+#D9C7B5
+#B08A62
+#231A15
